@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050a14" />
+  <meta name="description" content="Encuentra aquí mis redes sociales y mi perfil de Roblox." />
+  <title>MAZAPÁN — Mis espacios</title>
+  <style>
+    :root { --ice:#b9e8ff; --blue:#6eb9e8; --muted:#91a9bd; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; color:#eef8ff;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: radial-gradient(ellipse at 50% 8%, #142b43 0%, #091321 42%, #030710 100%);
+      display:grid; place-items:center; padding:32px 16px; overflow-x:hidden;
+    }
+    body::before, body::after {
+      content:""; position:fixed; width:360px; height:360px; border-radius:50%;
+      filter:blur(85px); opacity:.20; pointer-events:none; z-index:0;
+      background:#318ac7;
+    }
+    body::before { top:-150px; left:-150px; }
+    body::after { right:-170px; bottom:-150px; background:#315a9b; }
+    .shell { width:min(100%, 520px); position:relative; z-index:1; }
+    .topline { display:flex; align-items:center; justify-content:space-between; color:#7894aa; font-size:10px; letter-spacing:.24em; text-transform:uppercase; margin:0 4px 22px; }
+    .topline span:last-child { color:#b9dff5; }
+    .hero {
+      position:relative; overflow:hidden; text-align:center; padding:42px 24px 32px;
+      border:1px solid rgba(172,220,249,.22); border-radius:25px;
+      background:linear-gradient(145deg, rgba(21,42,62,.78), rgba(5,12,23,.88));
+      box-shadow:0 22px 80px rgba(0,0,0,.38), inset 0 1px rgba(255,255,255,.06);
+    }
+    .hero::before { content:""; position:absolute; width:250px; height:250px; border:1px solid rgba(158,218,250,.10); border-radius:50%; top:-150px; left:calc(50% - 125px); box-shadow:0 0 0 22px rgba(158,218,250,.025),0 0 0 48px rgba(158,218,250,.018); }
+    .orb { width:74px; height:74px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; font-size:29px;
+      color:#e5f7ff; background:radial-gradient(circle at 35% 30%, #dff7ff, #70b9e4 36%, #183f62 72%);
+      box-shadow:0 0 32px rgba(111,190,238,.48), inset 0 0 18px rgba(255,255,255,.35); }
+    h1 { margin:0; font-size:clamp(28px, 8vw, 42px); font-weight:650; letter-spacing:.19em; text-indent:.19em; }
+    .sub { margin:12px 0 0; color:#a8c0d2; font-size:12px; letter-spacing:.17em; text-transform:uppercase; }
+    .rule { width:54px; height:1px; margin:25px auto 0; background:linear-gradient(90deg, transparent, #a9ddf8, transparent); }
+    .section-label { display:flex; align-items:center; gap:12px; margin:28px 5px 13px; color:#88a8bf; font-size:10px; letter-spacing:.24em; text-transform:uppercase; }
+    .section-label::after { content:""; height:1px; flex:1; background:linear-gradient(90deg, rgba(141,197,229,.35), transparent); }
+    .links { display:grid; gap:12px; }
+    .link {
+      display:flex; align-items:center; gap:15px; padding:15px 17px; min-height:76px;
+      color:#edf8ff; text-decoration:none; border-radius:17px;
+      border:1px solid rgba(163,211,240,.18);
+      background:linear-gradient(110deg, rgba(19,39,58,.83), rgba(8,17,30,.88));
+      box-shadow:inset 0 1px rgba(255,255,255,.035); transition:transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+    .link:hover { transform:translateY(-3px); border-color:rgba(174,226,255,.55); background:linear-gradient(110deg, rgba(29,61,87,.92), rgba(9,22,39,.95)); }
+    .icon { width:43px; height:43px; flex:0 0 43px; display:grid; place-items:center; border-radius:13px; color:#d9f2ff; font-size:19px;
+      border:1px solid rgba(166,218,248,.23); background:linear-gradient(145deg, rgba(116,183,222,.25), rgba(23,54,82,.28)); }
+    .copy { min-width:0; flex:1; }
+    .name { display:block; font-size:14px; font-weight:600; letter-spacing:.04em; }
+    .handle { display:block; margin-top:4px; color:#8faabe; font-size:11px; overflow-wrap:anywhere; }
+    .arrow { color:#9dcce8; font-size:19px; padding-left:5px; }
+    footer { text-align:center; color:#607b91; font-size:10px; letter-spacing:.17em; margin:25px 0 4px; text-transform:uppercase; }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { transition:none !important; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="topline"><span>PERSONAL SPACE · 01</span><span>ONLINE</span></div>
+    <header class="hero">
+      <div class="orb" aria-hidden="true">✧</div>
+      <h1>MAZAPÁN</h1>
+      <p class="sub">Mis redes · Mi mundo digital</p>
+      <div class="rule"></div>
+    </header>
+    <div class="section-label">Encuéntrame aquí</div>
+    <nav class="links" aria-label="Mis perfiles">
+      <a class="link" href="https://www.instagram.com/x_x_xmazapanx_x?avpt=em5xdGU5NTNwcm9v" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">◎</span><span class="copy"><span class="name">Instagram</span><span class="handle">@x_x_xmazapanx_x</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link" href="https://www.tiktok.com/@17_mazapan_" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">♪</span><span class="copy"><span class="name">TikTok</span><span class="handle">@17_mazapan_</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link" href="https://www.facebook.com/share/1erop1oAvC/" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">f</span><span class="copy"><span class="name">Facebook</span><span class="handle">Mi perfil de Facebook</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link" href="https://www.roblox.com/share?code=92128f0741d292498fb2ab0c78968859&amp;type=Profile&amp;source=ProfileShare&amp;stamp=1798330752513" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">◇</span><span class="copy"><span class="name">Roblox</span><span class="handle">Mi perfil de Roblox</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+    <footer>EST. IN MY OWN WORLD · MAZAPÁN</footer>
+  </main>
+</body>
+</html>
