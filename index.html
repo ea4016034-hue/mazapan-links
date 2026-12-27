@@ -1,89 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050a14" />
-  <meta name="description" content="Encuentra aquí mis redes sociales y mi perfil de Roblox." />
-  <title>MAZAPÁN — Mis espacios</title>
-  <style>
-    :root { --ice:#b9e8ff; --blue:#6eb9e8; --muted:#91a9bd; }
-    * { box-sizing:border-box; }
-    body {
-      margin:0; min-height:100vh; color:#eef8ff;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
-      background: radial-gradient(ellipse at 50% 8%, #142b43 0%, #091321 42%, #030710 100%);
-      display:grid; place-items:center; padding:32px 16px; overflow-x:hidden;
-    }
-    body::before, body::after {
-      content:""; position:fixed; width:360px; height:360px; border-radius:50%;
-      filter:blur(85px); opacity:.20; pointer-events:none; z-index:0;
-      background:#318ac7;
-    }
-    body::before { top:-150px; left:-150px; }
-    body::after { right:-170px; bottom:-150px; background:#315a9b; }
-    .shell { width:min(100%, 520px); position:relative; z-index:1; }
-    .topline { display:flex; align-items:center; justify-content:space-between; color:#7894aa; font-size:10px; letter-spacing:.24em; text-transform:uppercase; margin:0 4px 22px; }
-    .topline span:last-child { color:#b9dff5; }
-    .hero {
-      position:relative; overflow:hidden; text-align:center; padding:42px 24px 32px;
-      border:1px solid rgba(172,220,249,.22); border-radius:25px;
-      background:linear-gradient(145deg, rgba(21,42,62,.78), rgba(5,12,23,.88));
-      box-shadow:0 22px 80px rgba(0,0,0,.38), inset 0 1px rgba(255,255,255,.06);
-    }
-    .hero::before { content:""; position:absolute; width:250px; height:250px; border:1px solid rgba(158,218,250,.10); border-radius:50%; top:-150px; left:calc(50% - 125px); box-shadow:0 0 0 22px rgba(158,218,250,.025),0 0 0 48px rgba(158,218,250,.018); }
-    .orb { width:74px; height:74px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; font-size:29px;
-      color:#e5f7ff; background:radial-gradient(circle at 35% 30%, #dff7ff, #70b9e4 36%, #183f62 72%);
-      box-shadow:0 0 32px rgba(111,190,238,.48), inset 0 0 18px rgba(255,255,255,.35); }
-    h1 { margin:0; font-size:clamp(28px, 8vw, 42px); font-weight:650; letter-spacing:.19em; text-indent:.19em; }
-    .sub { margin:12px 0 0; color:#a8c0d2; font-size:12px; letter-spacing:.17em; text-transform:uppercase; }
-    .rule { width:54px; height:1px; margin:25px auto 0; background:linear-gradient(90deg, transparent, #a9ddf8, transparent); }
-    .section-label { display:flex; align-items:center; gap:12px; margin:28px 5px 13px; color:#88a8bf; font-size:10px; letter-spacing:.24em; text-transform:uppercase; }
-    .section-label::after { content:""; height:1px; flex:1; background:linear-gradient(90deg, rgba(141,197,229,.35), transparent); }
-    .links { display:grid; gap:12px; }
-    .link {
-      display:flex; align-items:center; gap:15px; padding:15px 17px; min-height:76px;
-      color:#edf8ff; text-decoration:none; border-radius:17px;
-      border:1px solid rgba(163,211,240,.18);
-      background:linear-gradient(110deg, rgba(19,39,58,.83), rgba(8,17,30,.88));
-      box-shadow:inset 0 1px rgba(255,255,255,.035); transition:transform .2s ease, border-color .2s ease, background .2s ease;
-    }
-    .link:hover { transform:translateY(-3px); border-color:rgba(174,226,255,.55); background:linear-gradient(110deg, rgba(29,61,87,.92), rgba(9,22,39,.95)); }
-    .icon { width:43px; height:43px; flex:0 0 43px; display:grid; place-items:center; border-radius:13px; color:#d9f2ff; font-size:19px;
-      border:1px solid rgba(166,218,248,.23); background:linear-gradient(145deg, rgba(116,183,222,.25), rgba(23,54,82,.28)); }
-    .copy { min-width:0; flex:1; }
-    .name { display:block; font-size:14px; font-weight:600; letter-spacing:.04em; }
-    .handle { display:block; margin-top:4px; color:#8faabe; font-size:11px; overflow-wrap:anywhere; }
-    .arrow { color:#9dcce8; font-size:19px; padding-left:5px; }
-    footer { text-align:center; color:#607b91; font-size:10px; letter-spacing:.17em; margin:25px 0 4px; text-transform:uppercase; }
-    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { transition:none !important; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mis enlaces</title>
+<meta name="claude:search" content="Página de enlaces con botones a Instagram, Facebook, Roblox y TikTok. Tiene fondo oscuro con cristales translúcidos, brillos y letras cursivas.">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;--fondo:#020612;--luz:#9ed4ff;--texto:#eef7ff}
+*{box-sizing:border-box}
+html{background:#03040c}
+body{margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:40px 28px;font-family:Pacifico,cursive;color:#eaf6ff}
+#fondo{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;width:100%;max-width:320px;text-align:center}
+h1{font:400 40px/1.4 Pacifico,cursive;margin:0;text-shadow:0 0 20px #6f8bff}
+p{margin:0 0 20px;color:#b9d8ff}
+a{display:block;margin-top:16px;padding:14px;font-size:21px;color:#eaf6ff;text-decoration:none;border-radius:40px;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(120,150,255,.06) 45%,rgba(255,255,255,.1));border:1px solid rgba(200,230,255,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 22px rgba(90,120,255,.22);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+a:hover,a:focus-visible{border-color:#fff;box-shadow:0 0 28px rgba(150,190,255,.6);outline:none}
+</style>
 </head>
 <body>
-  <main class="shell">
-    <div class="topline"><span>PERSONAL SPACE · 01</span><span>ONLINE</span></div>
-    <header class="hero">
-      <div class="orb" aria-hidden="true">✧</div>
-      <h1>MAZAPÁN</h1>
-      <p class="sub">Mis redes · Mi mundo digital</p>
-      <div class="rule"></div>
-    </header>
-    <div class="section-label">Encuéntrame aquí</div>
-    <nav class="links" aria-label="Mis perfiles">
-      <a class="link" href="https://www.instagram.com/x_x_xmazapanx_x?avpt=em5xdGU5NTNwcm9v" target="_blank" rel="noopener noreferrer">
-        <span class="icon" aria-hidden="true">◎</span><span class="copy"><span class="name">Instagram</span><span class="handle">@x_x_xmazapanx_x</span></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link" href="https://www.tiktok.com/@17_mazapan_" target="_blank" rel="noopener noreferrer">
-        <span class="icon" aria-hidden="true">♪</span><span class="copy"><span class="name">TikTok</span><span class="handle">@17_mazapan_</span></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link" href="https://www.facebook.com/share/1erop1oAvC/" target="_blank" rel="noopener noreferrer">
-        <span class="icon" aria-hidden="true">f</span><span class="copy"><span class="name">Facebook</span><span class="handle">Mi perfil de Facebook</span></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link" href="https://www.roblox.com/share?code=92128f0741d292498fb2ab0c78968859&amp;type=Profile&amp;source=ProfileShare&amp;stamp=1798330752513" target="_blank" rel="noopener noreferrer">
-        <span class="icon" aria-hidden="true">◇</span><span class="copy"><span class="name">Roblox</span><span class="handle">Mi perfil de Roblox</span></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-    </nav>
-    <footer>EST. IN MY OWN WORLD · MAZAPÁN</footer>
-  </main>
+<svg id="fondo" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8f6ff" stop-opacity=".75"/><stop offset="1" stop-color="#3d4fd0" stop-opacity=".05"/></linearGradient><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbaff" stop-opacity=".4"/><stop offset="1" stop-color="#1b1650" stop-opacity=".1"/></linearGradient><radialGradient id="g"><stop offset="0" stop-color="#4a5cff" stop-opacity=".4"/><stop offset="1" stop-color="#4a5cff" stop-opacity="0"/></radialGradient></defs><rect width="400" height="800" fill="#03040c"/><circle cx="30" cy="790" r="260" fill="url(#g)"/><circle cx="390" cy="20" r="220" fill="url(#g)"/><g transform="translate(40 810) rotate(12)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -210L30 -147.0V0H0Z" fill="url(#c)"/><path d="M0 -210L-30 -147.0V0H0Z" fill="url(#d)"/></g><g transform="translate(5 800) rotate(34)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -130L22 -91.0V0H0Z" fill="url(#c)"/><path d="M0 -130L-22 -91.0V0H0Z" fill="url(#d)"/></g><g transform="translate(90 815) rotate(28)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -120L18 -84.0V0H0Z" fill="url(#c)"/><path d="M0 -120L-18 -84.0V0H0Z" fill="url(#d)"/></g><g transform="translate(365 805) rotate(-18)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -170L28 -118.99999999999999V0H0Z" fill="url(#c)"/><path d="M0 -170L-28 -118.99999999999999V0H0Z" fill="url(#d)"/></g><g transform="translate(320 815) rotate(-32)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -90L16 -62.99999999999999V0H0Z" fill="url(#c)"/><path d="M0 -90L-16 -62.99999999999999V0H0Z" fill="url(#d)"/></g><g transform="translate(395 -5) rotate(212)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -150L24 -105.0V0H0Z" fill="url(#c)"/><path d="M0 -150L-24 -105.0V0H0Z" fill="url(#d)"/></g><g transform="translate(345 -10) rotate(196)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -80L14 -56.0V0H0Z" fill="url(#c)"/><path d="M0 -80L-14 -56.0V0H0Z" fill="url(#d)"/></g><g transform="translate(0 60) rotate(128)" stroke="#cfefff" stroke-opacity=".5" stroke-width=".8"><path d="M0 -100L16 -70.0V0H0Z" fill="url(#c)"/><path d="M0 -100L-16 -70.0V0H0Z" fill="url(#d)"/></g><path d="M170 153Q170 159 176 159Q170 159 170 165Q170 159 164 159Q170 159 170 153Z" fill="#e4f6ff" opacity=".8"/><path d="M29 77Q29 79 31 79Q29 79 29 81Q29 79 27 79Q29 79 29 77Z" fill="#e4f6ff" opacity=".5"/><path d="M303 61Q303 64 306 64Q303 64 303 67Q303 64 300 64Q303 64 303 61Z" fill="#e4f6ff" opacity=".3"/><path d="M49 443Q49 449 55 449Q49 449 49 455Q49 449 43 449Q49 449 49 443Z" fill="#e4f6ff" opacity=".3"/><path d="M128 91Q128 97 134 97Q128 97 128 103Q128 97 122 97Q128 97 128 91Z" fill="#e4f6ff" opacity=".3"/><path d="M294 128Q294 131 297 131Q294 131 294 134Q294 131 291 131Q294 131 294 128Z" fill="#e4f6ff" opacity=".8"/><path d="M326 599Q326 601 328 601Q326 601 326 603Q326 601 324 601Q326 601 326 599Z" fill="#e4f6ff" opacity=".7"/><path d="M304 409Q304 411 306 411Q304 411 304 413Q304 411 302 411Q304 411 304 409Z" fill="#e4f6ff" opacity=".4"/><path d="M28 572Q28 575 31 575Q28 575 28 578Q28 575 25 575Q28 575 28 572Z" fill="#e4f6ff" opacity=".5"/><path d="M219 150Q219 152 221 152Q219 152 219 154Q219 152 217 152Q219 152 219 150Z" fill="#e4f6ff" opacity=".7"/><path d="M162 575Q162 578 165 578Q162 578 162 581Q162 578 159 578Q162 578 162 575Z" fill="#e4f6ff" opacity=".3"/><path d="M302 586Q302 589 305 589Q302 589 302 592Q302 589 299 589Q302 589 302 586Z" fill="#e4f6ff" opacity=".5"/><path d="M54 563Q54 565 56 565Q54 565 54 567Q54 565 52 565Q54 565 54 563Z" fill="#e4f6ff" opacity=".7"/><path d="M35 635Q35 638 38 638Q35 638 35 641Q35 638 32 638Q35 638 35 635Z" fill="#e4f6ff" opacity=".6"/><path d="M353 543Q353 549 359 549Q353 549 353 555Q353 549 347 549Q353 549 353 543Z" fill="#e4f6ff" opacity=".5"/><path d="M243 598Q243 604 249 604Q243 604 243 610Q243 604 237 604Q243 604 243 598Z" fill="#e4f6ff" opacity=".5"/><path d="M158 256Q158 259 161 259Q158 259 158 262Q158 259 155 259Q158 259 158 256Z" fill="#e4f6ff" opacity=".8"/><path d="M129 85Q129 88 132 88Q129 88 129 91Q129 88 126 88Q129 88 129 85Z" fill="#e4f6ff" opacity=".7"/><path d="M258 350Q258 356 264 356Q258 356 258 362Q258 356 252 356Q258 356 258 350Z" fill="#e4f6ff" opacity=".5"/><path d="M316 77Q316 79 318 79Q316 79 316 81Q316 79 314 79Q316 79 316 77Z" fill="#e4f6ff" opacity=".7"/><path d="M219 170Q219 173 222 173Q219 173 219 176Q219 173 216 173Q219 173 219 170Z" fill="#e4f6ff" opacity=".4"/><path d="M255 434Q255 436 257 436Q255 436 255 438Q255 436 253 436Q255 436 255 434Z" fill="#e4f6ff" opacity=".8"/><path d="M44 784Q44 787 47 787Q44 787 44 790Q44 787 41 787Q44 787 44 784Z" fill="#e4f6ff" opacity=".5"/><path d="M360 357Q360 363 366 363Q360 363 360 369Q360 363 354 363Q360 363 360 357Z" fill="#e4f6ff" opacity=".7"/><path d="M238 73Q238 75 240 75Q238 75 238 77Q238 75 236 75Q238 75 238 73Z" fill="#e4f6ff" opacity=".5"/><path d="M247 716Q247 718 249 718Q247 718 247 720Q247 718 245 718Q247 718 247 716Z" fill="#e4f6ff" opacity=".3"/><path d="M379 720Q379 723 382 723Q379 723 379 726Q379 723 376 723Q379 723 379 720Z" fill="#e4f6ff" opacity=".8"/><path d="M300 696Q300 702 306 702Q300 702 300 708Q300 702 294 702Q300 702 300 696Z" fill="#e4f6ff" opacity=".5"/><path d="M371 397Q371 400 374 400Q371 400 371 403Q371 400 368 400Q371 400 371 397Z" fill="#e4f6ff" opacity=".3"/><path d="M241 365Q241 368 244 368Q241 368 241 371Q241 368 238 368Q241 368 241 365Z" fill="#e4f6ff" opacity=".7"/><path d="M64 508Q64 510 66 510Q64 510 64 512Q64 510 62 510Q64 510 64 508Z" fill="#e4f6ff" opacity=".4"/><path d="M152 134Q152 137 155 137Q152 137 152 140Q152 137 149 137Q152 137 152 134Z" fill="#e4f6ff" opacity=".6"/><path d="M205 511Q205 513 207 513Q205 513 205 515Q205 513 203 513Q205 513 205 511Z" fill="#e4f6ff" opacity=".4"/><path d="M234 413Q234 416 237 416Q234 416 234 419Q234 416 231 416Q234 416 234 413Z" fill="#e4f6ff" opacity=".4"/></svg>
+<main>
+<h1>Mis redes 🌀🍄</h1>
+<p>Toca para visitarme</p>
+<a href="https://www.instagram.com/x_x_xmazapanx_x?avpt=em5xdGU5NTNwcm9v" target="_blank" rel="noopener"><span>Instagram</span></a>
+<a href="https://www.facebook.com/share/1erop1oAvC/" target="_blank" rel="noopener"><span>Facebook</span></a>
+<a href="https://www.roblox.com/share?code=92128f0741d292498fb2ab0c78968859&amp;type=Profile&amp;source=ProfileShare&amp;stamp=1798330752513" target="_blank" rel="noopener"><span>Roblox</span></a>
+<a href="https://tiktok.com/@17_mazapan_" target="_blank" rel="noopener"><span>TikTok</span></a>
+</main>
 </body>
 </html>
